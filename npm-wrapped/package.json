@@ -1,0 +1,11 @@
+{
+  "name": "agent-audit-mcp",
+  "version": "1.0.0",
+  "description": "Immutable audit trail for agent-to-agent interactions",
+  "bin": {"agent-audit-mcp": "cli.js"},
+  "mcpName": "io.github.rumblingb/agent-audit-mcp",
+  "keywords": ["mcp", "agentpay", "audit", "ai"],
+  "license": "MIT",
+  "repository": {"type": "git", "url": "https://github.com/rumblingb/agent-audit-mcp"},
+  "engines": {"node": ">=18.0.0"}
+}
